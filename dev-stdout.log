@@ -1,0 +1,3565 @@
+[36m[2025-10-16T15:27:07.723] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T15:27:17.691] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T15:27:25.644] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T15:27:48.321] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/KLIcnRJGDuP
+[36m[2025-10-16T15:30:06.899] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T15:30:12.717] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T15:30:22.026] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T15:30:48.459] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/ICKGQXMrDec
+[36m[2025-10-16T15:33:08.018] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T15:33:14.766] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T15:33:31.348] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T15:33:55.999] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/IW93uWuoffi
+[36m[2025-10-16T15:36:07.470] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T15:36:12.072] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T15:36:29.476] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T15:36:53.254] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/GkJl6Esu19i
+[36m[2025-10-16T15:39:08.203] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T15:39:15.631] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T15:39:26.519] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T15:39:47.148] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/PYs0dvBo9NT
+[36m[2025-10-16T15:42:03.915] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T15:42:15.993] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T15:42:24.739] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T15:42:55.316] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/ON4wegZgzLK
+[36m[2025-10-16T15:45:04.356] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T15:45:17.215] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T15:45:27.413] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T15:46:06.442] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/EFDsNjO5MMA
+[36m[2025-10-16T15:48:03.588] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T15:48:13.791] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T15:48:23.781] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T15:48:54.910] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/GOl3EqZaDNe
+[36m[2025-10-16T15:51:07.661] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T15:51:14.331] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T15:51:24.829] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T15:51:46.816] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/CYQ8AVIKNtF
+[36m[2025-10-16T15:54:07.182] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T15:54:14.717] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T15:54:24.152] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T15:54:55.797] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/mPtnwcOfaDY
+[36m[2025-10-16T15:57:09.096] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T15:57:20.083] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T15:57:35.770] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T15:58:15.369] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/NjYDLUuXyKT
+[36m[2025-10-16T16:00:08.424] [DEBUG] Zebra dev sync - [39mStart events rule with frequency: At 0 minutes past the hour, every 2 hours
+[36m[2025-10-16T16:00:08.427] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T16:00:14.903] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T16:00:15.228] [DEBUG] Zebra dev sync - [39mPreparing synchronization
+[36m[2025-10-16T16:00:22.842] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T16:00:25.008] [DEBUG] Zebra dev sync - [39mImporting in instance Zebra dev
+[36m[2025-10-16T16:00:43.949] [DEBUG] Zebra dev sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/rWz8yBXDQyq
+[36m[2025-10-16T16:00:48.586] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/aVjrbFiXrAV
+[36m[2025-10-16T16:03:08.579] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T16:03:14.835] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T16:03:25.014] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T16:03:47.316] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/kpNpTIxheHU
+[36m[2025-10-16T16:06:07.910] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T16:06:16.268] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T16:06:29.251] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T16:07:02.353] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/TzbOP1hkqZp
+[36m[2025-10-16T16:09:08.179] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T16:09:14.395] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T16:09:25.208] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T16:09:56.060] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/B8Umvkqm9AN
+[36m[2025-10-16T16:12:07.227] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T16:12:12.497] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T16:12:21.109] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T16:12:44.081] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/iK9HtpzueRh
+[36m[2025-10-16T16:15:09.176] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T16:15:15.945] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T16:15:24.861] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T16:15:50.835] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/EFr23ofajFq
+[36m[2025-10-16T16:18:07.832] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T16:18:14.647] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T16:18:26.823] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T16:18:56.100] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/WT5ijTJryfO
+[36m[2025-10-16T16:21:07.830] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T16:21:14.430] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T16:21:27.059] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T16:21:48.418] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/eeDgemm176g
+[36m[2025-10-16T16:24:07.834] [DEBUG] Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-16T16:24:14.045] [DEBUG] Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-16T16:24:28.950] [DEBUG] Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-16T16:25:00.226] [DEBUG] Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/xoFvcO5hDqb
+[35m[2025-10-17T00:46:27.092] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:46:41.984] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:46:57.056] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:47:11.999] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:47:27.007] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:47:42.037] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:47:56.987] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:48:11.981] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:48:30.988] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:48:45.947] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:49:00.948] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:49:16.043] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:49:31.106] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:49:46.045] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:50:00.995] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:50:16.025] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:50:31.102] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:50:46.038] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:51:01.020] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:51:15.992] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:51:31.109] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:51:46.008] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:52:00.993] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:52:15.946] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:52:31.011] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:52:46.063] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:53:00.976] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:53:16.008] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:53:30.958] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:53:46.071] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:54:01.035] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:54:15.991] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:54:31.094] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:54:45.972] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:55:01.017] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:55:15.979] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:55:30.970] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:55:46.082] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:56:00.988] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:56:16.056] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:56:31.012] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:56:46.018] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:57:01.041] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:57:15.990] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:57:31.042] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:57:46.027] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:58:00.978] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:58:15.956] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:58:30.957] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:58:46.103] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:59:01.055] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:59:15.976] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:59:31.103] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T00:59:46.081] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:00:01.093] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:00:20.351] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:00:50.722] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:01:10.035] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:01:40.417] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:01:55.083] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:02:19.562] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:02:34.150] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:02:49.375] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:03:04.236] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:03:19.163] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:03:33.947] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:03:49.162] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:04:03.985] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:04:19.015] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:04:34.026] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:04:48.952] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:05:03.984] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:05:18.988] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:05:34.087] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:05:49.012] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:06:04.140] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:06:18.930] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:06:34.035] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:06:49.007] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:07:04.072] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:07:18.985] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:07:34.069] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:07:48.992] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:08:04.008] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:08:19.076] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:08:34.083] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:08:49.077] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:09:04.008] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:09:18.961] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:09:33.982] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:09:48.950] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:10:04.037] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:10:18.978] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:10:33.929] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:10:49.024] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:11:04.012] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:11:18.942] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:11:33.934] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:11:48.951] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:12:03.971] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:12:19.038] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:12:34.104] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:12:49.008] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:13:03.969] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:13:18.998] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:13:33.995] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:13:49.014] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:14:03.933] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:14:18.953] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:14:33.948] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:14:48.949] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:15:04.145] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:15:18.983] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:15:33.996] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:15:48.937] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:16:03.996] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:16:18.939] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:16:34.035] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:16:49.185] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:17:04.022] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:17:18.996] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:17:34.034] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:17:48.972] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:18:04.040] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:18:19.015] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:18:33.999] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:18:48.959] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:19:03.962] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:19:19.001] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:19:33.993] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:19:49.005] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:20:04.051] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:20:18.983] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:20:34.018] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:20:48.976] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:21:04.007] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:21:18.935] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:21:33.959] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:21:48.999] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:22:03.956] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:22:18.991] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:22:33.924] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:22:48.930] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:23:04.070] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:23:18.976] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:23:34.014] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:23:49.023] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:24:03.976] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:24:19.027] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:24:34.079] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:24:49.010] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:25:03.974] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:25:18.928] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:25:33.987] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:25:49.035] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:26:03.986] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:26:18.977] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:26:33.933] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:26:48.972] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:27:03.992] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:27:19.009] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:27:33.942] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:27:48.944] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:28:03.999] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:28:18.949] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:28:33.991] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:28:49.056] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:29:04.107] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:29:19.061] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:29:37.977] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:29:56.924] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:30:15.977] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:30:34.932] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:30:53.981] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:31:08.932] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:31:23.999] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:31:39.039] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:31:53.941] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:32:09.042] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:32:23.991] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:32:39.044] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:32:54.097] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:33:08.942] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:33:24.011] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:33:38.932] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:33:54.007] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:34:09.030] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:34:23.998] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:34:38.932] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:34:54.007] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:35:08.957] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:35:23.915] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:35:38.928] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:35:53.956] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:36:08.982] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:36:23.911] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:36:38.967] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:36:53.936] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:37:08.969] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:37:23.953] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:37:39.074] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:37:53.924] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:38:09.007] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:38:24.028] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:38:38.941] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:38:53.996] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:39:08.984] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:39:23.933] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:39:38.986] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:39:53.975] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:40:08.949] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:40:23.951] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:40:38.991] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:40:54.051] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:41:08.996] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:41:23.955] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:41:39.001] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:41:53.934] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:42:08.957] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:42:23.952] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:42:38.901] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:42:53.963] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:43:08.963] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:43:23.972] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:43:39.014] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:43:53.948] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:44:08.961] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:44:23.966] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:44:39.004] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:44:53.911] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:45:08.968] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:45:23.979] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:45:38.988] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:45:53.997] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:46:08.951] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:46:24.082] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:46:38.906] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:46:53.906] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:47:08.928] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:47:23.924] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:47:38.952] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:47:53.973] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:48:08.991] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:48:23.995] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:48:38.919] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:48:53.939] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:49:08.957] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:49:23.955] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:49:38.912] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:49:53.913] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:50:08.915] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:50:23.904] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:50:38.941] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:50:53.936] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:51:08.953] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:51:23.952] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:51:38.974] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:51:53.931] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:52:08.943] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:52:23.942] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:52:38.965] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:52:53.938] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:53:08.954] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:53:23.993] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:53:38.894] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:53:54.012] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:54:08.909] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:54:23.912] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:54:38.908] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:54:53.913] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:55:08.950] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:55:23.956] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:55:38.990] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:55:54.023] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:56:08.931] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:56:23.935] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:56:38.991] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:56:53.966] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:57:08.988] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:57:23.918] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:57:38.912] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:57:53.911] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:58:08.936] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:58:23.934] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:58:38.925] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:58:53.949] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:59:08.969] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:59:23.979] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:59:38.900] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T01:59:53.908] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:00:08.947] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:00:23.944] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:00:38.966] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:00:59.360] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:01:19.741] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:01:40.148] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:01:56.646] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:02:16.868] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:02:31.960] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:02:46.982] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:03:01.896] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:03:22.278] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:03:42.646] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:03:57.980] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:04:23.364] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:05:14.046] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T02:05:44.428] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:06:04.784] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:06:25.146] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:06:39.948] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:06:54.963] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:07:09.919] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:07:24.917] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:07:39.966] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:08:00.368] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:08:20.759] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:08:35.885] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:08:50.888] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:09:05.900] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:09:20.945] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:09:35.917] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:09:50.905] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:10:05.967] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:10:20.888] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:10:35.885] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:10:50.924] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:11:05.895] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:11:20.934] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:11:35.924] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:11:50.929] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:12:05.920] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:12:20.932] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:12:35.975] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:12:50.883] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:13:05.913] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:13:20.940] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T02:13:33.397] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T09:10:22.817] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T09:10:33.244] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T09:10:43.473] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T09:10:53.681] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T09:11:03.912] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T09:11:14.132] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T09:11:24.363] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T09:11:34.572] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T09:11:44.771] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T09:11:54.972] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T09:12:05.280] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[32m[2025-10-17T09:12:18.175] [INFO] main - [39m--------------------------------------------------------------------------
+[32m[2025-10-17T09:12:18.176] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user Manuel_Silva
+[32m[2025-10-17T09:12:18.239] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-17T09:12:22.103] [INFO] scheduler - [39mScheduling sync rule Zebra training sync (KNrXr0jyP1a) at 2025-10-17T09:15:00.000+02:00
+[32m[2025-10-17T09:12:22.104] [INFO] scheduler - [39mScheduling sync rule Zebra dev sync (x5FKiPjKf0A) at 2025-10-17T10:00:00.000+02:00
+[91m[2025-10-17T09:13:12.971] [ERROR] scheduler - [39m{
+  "request": {
+    "method": "get",
+    "url": "constants",
+    "params": {
+      "paging": false,
+      "fields": "code,created,description,externalAccess,id,lastUpdated,name,publicAccess,shortName,userAccesses[access,displayName,id,name],userGroupAccesses[access,displayName,id,name],user[id,name]",
+      "filter": [
+        "code:eq:MDSYNC_config"
+      ]
+    }
+  }
+}
+[91m[2025-10-17T09:14:10.746] [ERROR] scheduler - [39m{
+  "request": {
+    "method": "get",
+    "url": "constants",
+    "params": {
+      "paging": false,
+      "fields": "code,created,description,externalAccess,id,lastUpdated,name,publicAccess,shortName,userAccesses[access,displayName,id,name],userGroupAccesses[access,displayName,id,name],user[id,name]",
+      "filter": [
+        "code:eq:MDSYNC_config"
+      ]
+    }
+  }
+}
+[91m[2025-10-17T09:15:10.140] [ERROR] scheduler - [39m{
+  "request": {
+    "method": "get",
+    "url": "constants",
+    "params": {
+      "paging": false,
+      "fields": "code,created,description,externalAccess,id,lastUpdated,name,publicAccess,shortName,userAccesses[access,displayName,id,name],userGroupAccesses[access,displayName,id,name],user[id,name]",
+      "filter": [
+        "code:eq:MDSYNC_config"
+      ]
+    }
+  }
+}
+[35m[2025-10-17T09:15:22.735] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T09:15:35.721] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T09:15:48.591] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T09:16:01.058] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T09:16:14.343] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T09:16:19.479] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T09:16:30.705] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T09:16:43.192] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T09:16:56.435] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T09:17:12.926] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T09:17:24.934] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:40:04.403] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T17:40:24.672] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T17:40:44.940] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T17:41:05.191] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T17:41:25.465] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T17:41:45.719] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T17:42:06.022] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T17:42:26.269] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T17:42:36.571] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-17T17:42:48.345] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:43:00.522] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:43:12.430] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:43:24.104] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:43:35.967] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:43:47.962] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:43:59.625] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:44:11.149] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:44:23.123] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:44:35.060] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:44:47.299] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:45:00.229] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:45:11.930] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:45:23.661] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:45:35.664] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:45:47.222] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:45:59.574] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:46:11.556] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:46:23.027] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:46:34.568] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:46:47.139] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:46:58.892] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:47:11.107] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:47:23.100] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:47:34.958] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-17T17:47:47.186] [FATAL] main - [39mUnable to connect with remote instance
+[32m[2025-10-21T15:44:06.542] [INFO] main - [39m--------------------------------------------------------------------------
+[32m[2025-10-21T15:44:06.544] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user Manuel_Silva
+[32m[2025-10-21T15:44:06.590] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-21T15:44:12.073] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-21T15:45:00.000+02:00
+[35m[2025-10-21T15:46:56.772] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T15:47:07.160] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T15:47:17.411] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T15:47:27.749] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[32m[2025-10-21T15:47:43.868] [INFO] main - [39m--------------------------------------------------------------------------
+[32m[2025-10-21T15:47:43.869] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user Manuel_Silva
+[32m[2025-10-21T15:47:43.905] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-21T15:47:51.988] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-21T15:48:00.000+02:00
+[32m[2025-10-21T15:53:44.305] [INFO] main - [39m--------------------------------------------------------------------------
+[32m[2025-10-21T15:53:44.308] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user Manuel_Silva
+[32m[2025-10-21T15:53:44.342] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-21T15:53:56.742] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-21T15:54:00.000+02:00
+[36m[2025-10-21T15:54:03.559] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T15:54:11.275] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T15:54:33.041] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T15:54:55.677] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/M09ssKT22ff
+[36m[2025-10-21T15:57:03.947] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T15:57:10.954] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T15:57:30.883] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T15:57:52.357] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/pk5wGEOvXgB
+[36m[2025-10-21T16:00:10.308] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:00:20.447] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:00:33.423] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:00:56.582] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/PlUPHJmYM8e
+[32m[2025-10-21T16:03:23.473] [INFO] main - [39m--------------------------------------------------------------------------
+[32m[2025-10-21T16:03:23.475] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user Manuel_Silva
+[32m[2025-10-21T16:03:23.505] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-21T16:03:26.463] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-21T16:06:00.000+02:00
+[36m[2025-10-21T16:06:08.970] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:06:21.286] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:06:40.612] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:06:53.080] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/U3IZMmTSiF6
+[36m[2025-10-21T16:09:05.953] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:09:10.749] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:09:16.892] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:09:40.843] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/c8RztCfNdqJ
+[36m[2025-10-21T16:12:04.417] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:12:13.302] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:12:27.458] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:12:44.354] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/XYHuK9uXxvk
+[36m[2025-10-21T16:15:05.159] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:15:12.157] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:15:22.378] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:15:44.983] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/QgKbqpWkkMh
+[36m[2025-10-21T16:18:11.051] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:18:19.137] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:18:27.636] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:18:52.542] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/JskcXehblSi
+[36m[2025-10-21T16:21:07.954] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:21:20.560] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:21:39.013] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:22:04.972] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/r9Rz5yYBHlh
+[36m[2025-10-21T16:24:06.097] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:24:13.770] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:24:31.976] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:24:50.964] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/vEl3WRwioMv
+[36m[2025-10-21T16:27:03.842] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:27:10.265] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:27:18.114] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:27:39.810] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/B3QCgxnLqAf
+[36m[2025-10-21T16:30:09.532] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:30:22.075] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:30:36.127] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:31:00.376] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/EUEodK8Tomu
+[36m[2025-10-21T16:33:06.185] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:33:27.515] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:34:29.864] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:35:55.836] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/JIRinv1E5IF
+[36m[2025-10-21T16:36:21.095] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:36:54.594] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:38:01.716] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:38:56.433] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/ysGIZ99fT1j
+[36m[2025-10-21T16:39:06.357] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:39:13.164] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:39:25.159] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:40:03.149] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/vuG715xKMAX
+[36m[2025-10-21T16:42:07.258] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:42:21.040] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:42:30.034] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:42:50.875] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/i9dcZ7aVfed
+[36m[2025-10-21T16:45:14.294] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:45:56.094] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:46:08.139] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:46:30.881] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/Hfy1y1RIb7F
+[36m[2025-10-21T16:48:14.205] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:48:30.689] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:48:49.639] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:49:32.020] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/ZRkZyiEMJNi
+[36m[2025-10-21T16:51:05.398] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:51:13.662] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:51:25.602] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:51:48.554] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/BojKy6C1eTO
+[36m[2025-10-21T16:54:12.256] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:54:22.621] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:54:33.409] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:54:58.000] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/eRUf9SLyQAe
+[36m[2025-10-21T16:57:06.761] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T16:57:25.108] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T16:57:40.374] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T16:58:03.680] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/YM8YNGt5m62
+[36m[2025-10-21T17:00:06.286] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:00:18.607] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:00:28.904] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:00:44.424] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/Qq8x4rLriLZ
+[36m[2025-10-21T17:03:11.271] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:03:20.569] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:03:32.197] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:03:53.539] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/AJSQLntAnE3
+[36m[2025-10-21T17:06:06.413] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:06:20.486] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:06:34.090] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:06:57.076] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/XrCQXP8XD0k
+[36m[2025-10-21T17:09:09.782] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:09:19.904] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:09:38.678] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:10:12.659] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/l7y6nY5hGsz
+[36m[2025-10-21T17:12:06.296] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:12:12.634] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:12:27.662] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:12:40.473] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/EF3qHtbutUX
+[36m[2025-10-21T17:15:06.400] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:15:16.380] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:15:27.871] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:15:46.987] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/i4rYkAtYAuh
+[36m[2025-10-21T17:18:05.245] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:18:10.942] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:18:29.916] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:18:48.037] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/Yp1q6XLmJpm
+[36m[2025-10-21T17:21:11.352] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:21:17.664] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:21:33.419] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:21:51.875] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/iRfqgQY15A2
+[36m[2025-10-21T17:24:06.975] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:24:14.534] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:24:26.000] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:24:44.002] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/nPGQoGh9yBL
+[36m[2025-10-21T17:27:03.849] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:27:14.225] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:27:25.934] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:27:44.499] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/t1i6PRkGq93
+[36m[2025-10-21T17:30:08.364] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:30:29.148] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:30:45.052] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:31:14.180] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/zGg0bt4hjuX
+[36m[2025-10-21T17:33:17.101] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:33:28.334] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:33:43.052] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:34:09.448] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/cDszAWJVgGt
+[36m[2025-10-21T17:36:17.154] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:36:36.654] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:36:50.184] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:37:25.831] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/mwuaDPONQYu
+[36m[2025-10-21T17:39:07.444] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:39:14.929] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:39:28.756] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:39:46.286] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/dUVQrxZLiCU
+[36m[2025-10-21T17:42:08.924] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:42:17.676] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:42:26.508] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:42:45.493] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/d3CrXYD9L4o
+[36m[2025-10-21T17:45:07.366] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:45:14.691] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:45:30.409] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:45:50.497] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/CG1owZCQpVw
+[36m[2025-10-21T17:48:07.252] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:48:14.358] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:48:21.812] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:48:43.216] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/mehKJGO5QX7
+[36m[2025-10-21T17:51:10.192] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:51:25.506] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:51:37.447] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:51:53.729] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/r6cZv3Ifxuj
+[36m[2025-10-21T17:54:05.550] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:54:17.362] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:54:35.567] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:54:55.900] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/PalAyOU0cxm
+[36m[2025-10-21T17:57:09.563] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T17:57:21.609] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T17:57:36.037] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T17:57:50.085] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/mpu5x5Ub2O6
+[36m[2025-10-21T18:00:07.169] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T18:00:16.226] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T18:00:22.351] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T18:00:35.773] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/PIIjtX3Oy2D
+[36m[2025-10-21T18:03:07.570] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T18:03:19.809] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T18:03:27.406] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T18:03:49.578] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/HQdWf7XpVTK
+[36m[2025-10-21T18:06:13.082] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T18:06:17.516] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T18:06:28.113] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T18:06:49.009] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/KWon2goEItr
+[36m[2025-10-21T18:09:07.082] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T18:09:11.934] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T18:09:18.246] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T18:09:32.864] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/x33uCYF7Up8
+[36m[2025-10-21T18:12:08.323] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T18:12:14.497] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T18:12:25.846] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T18:12:39.900] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/iaDC6mjyYCJ
+[36m[2025-10-21T18:15:04.224] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T18:15:17.064] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T18:15:27.264] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T18:15:50.031] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/bIz0lB9CiBG
+[36m[2025-10-21T18:18:08.004] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T18:18:14.402] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T18:18:21.944] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-21T18:18:35.725] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/AsrBx4dZSu2
+[36m[2025-10-21T18:21:10.322] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-21T18:21:21.838] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-21T18:21:30.091] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[91m[2025-10-21T18:21:57.088] [ERROR] Copy to TEST Zebra training sync - [39mFailed executing rule: {
+  "request": {
+    "method": "get",
+    "url": "constants",
+    "params": {
+      "paging": false,
+      "fields": "code,created,description,externalAccess,id,lastUpdated,name,publicAccess,shortName,userAccesses[access,displayName,id,name],userGroupAccesses[access,displayName,id,name],user[id,name]",
+      "filter": [
+        "code:eq:MDSYNC_config"
+      ]
+    }
+  }
+}
+[91m[2025-10-21T18:22:16.051] [ERROR] scheduler - [39m{
+  "request": {
+    "method": "get",
+    "url": "constants",
+    "params": {
+      "paging": false,
+      "fields": "code,created,description,externalAccess,id,lastUpdated,name,publicAccess,shortName,userAccesses[access,displayName,id,name],userGroupAccesses[access,displayName,id,name],user[id,name]",
+      "filter": [
+        "code:eq:MDSYNC_config"
+      ]
+    }
+  }
+}
+[91m[2025-10-21T18:23:16.290] [ERROR] scheduler - [39m{
+  "request": {
+    "method": "get",
+    "url": "constants",
+    "params": {
+      "paging": false,
+      "fields": "code,created,description,externalAccess,id,lastUpdated,name,publicAccess,shortName,userAccesses[access,displayName,id,name],userGroupAccesses[access,displayName,id,name],user[id,name]",
+      "filter": [
+        "code:eq:MDSYNC_config"
+      ]
+    }
+  }
+}
+[91m[2025-10-21T18:24:16.041] [ERROR] scheduler - [39m{
+  "request": {
+    "method": "get",
+    "url": "constants",
+    "params": {
+      "paging": false,
+      "fields": "code,created,description,externalAccess,id,lastUpdated,name,publicAccess,shortName,userAccesses[access,displayName,id,name],userGroupAccesses[access,displayName,id,name],user[id,name]",
+      "filter": [
+        "code:eq:MDSYNC_config"
+      ]
+    }
+  }
+}
+[35m[2025-10-21T18:24:59.995] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:25:23.426] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:26:07.866] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:26:31.207] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:26:41.536] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:26:56.178] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:27:07.776] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:27:21.436] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:27:32.727] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:27:43.164] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:27:57.036] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:28:08.102] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:28:20.516] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:28:35.591] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:28:46.820] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:29:00.758] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:29:11.656] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:29:22.419] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:29:37.461] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:29:49.037] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:29:59.336] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:30:13.900] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:30:24.346] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:30:40.308] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:31:01.527] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:31:19.599] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:31:31.036] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:31:43.150] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:31:57.128] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:32:09.386] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:32:24.860] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:32:36.283] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:33:17.681] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:33:36.497] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:33:47.750] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:34:13.390] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:34:27.899] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:34:41.373] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:34:55.081] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:35:05.379] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:35:19.915] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:35:43.253] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:36:27.991] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:37:12.124] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:37:35.534] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:38:20.055] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:38:44.316] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:39:26.108] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:40:13.053] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:40:44.487] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:41:28.415] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:41:40.532] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:41:54.248] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:42:07.136] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:42:17.443] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:42:32.286] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:42:42.695] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:42:58.300] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:43:09.331] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:43:20.282] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:43:35.851] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:43:46.155] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:43:56.837] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:44:10.489] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:44:21.204] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:44:31.492] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:44:45.206] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:44:56.031] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:45:06.326] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:45:20.080] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:45:31.102] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:45:44.407] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:45:55.426] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:46:05.761] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:46:19.369] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:46:30.738] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:46:41.020] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:46:54.875] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:47:05.920] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:47:16.559] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:47:30.474] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:47:41.272] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:47:51.584] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:48:05.053] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:48:15.722] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:48:29.186] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:48:39.689] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:48:52.245] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:49:07.023] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:49:18.102] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:49:29.254] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:49:44.839] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:49:55.143] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:50:09.732] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:50:21.448] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:50:35.038] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:50:51.364] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:51:04.087] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:51:28.107] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:51:51.647] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:52:35.448] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:52:50.876] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:53:04.344] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:53:14.869] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:53:28.259] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:53:38.569] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:53:48.847] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:54:04.129] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:54:16.900] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:54:27.198] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:54:40.625] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:54:51.265] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:55:02.048] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:55:15.688] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:55:26.330] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:55:40.552] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:55:50.851] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:56:01.132] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:56:14.570] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:56:25.262] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:56:35.574] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:56:49.021] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:56:59.298] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:57:09.925] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:57:23.250] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:57:33.917] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:57:44.226] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:57:57.650] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:58:08.438] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:58:18.713] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:58:33.583] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:58:44.348] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:59:07.779] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:59:23.290] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T18:59:37.476] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:59:47.782] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T18:59:59.018] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:00:12.895] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:00:23.267] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:00:33.552] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:00:47.073] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:00:57.420] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:01:07.758] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:01:21.197] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:01:31.857] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:01:46.932] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:01:57.303] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:02:11.417] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:02:58.402] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:03:13.788] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:03:27.246] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:03:37.569] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:03:47.860] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:04:01.247] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:04:11.586] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:04:21.879] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:04:35.291] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:04:45.675] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:04:56.634] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:05:10.244] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:05:20.544] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:05:30.898] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:05:45.416] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:05:57.156] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:06:07.550] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:06:23.534] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:06:47.327] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:07:05.026] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:07:15.570] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:07:30.565] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:07:42.191] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:07:56.729] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:08:07.912] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:08:18.291] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:09:08.951] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:09:30.339] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:09:54.570] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:10:11.184] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:10:21.560] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:10:32.140] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:10:45.811] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:10:57.284] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:11:07.589] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:11:21.024] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:11:31.984] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:11:43.321] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-21T19:12:06.810] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-21T19:12:25.342] [FATAL] main - [39mUnable to connect with remote instance
+[32m[2025-10-22T11:50:49.787] [INFO] main - [39m----------------------------------------------------------------------------------
+[32m[2025-10-22T11:50:49.796] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user automated_supervisor
+[32m[2025-10-22T11:50:49.884] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-22T11:50:58.619] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-22T11:51:00.000+02:00
+[36m[2025-10-22T11:51:01.835] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T11:51:11.597] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T11:51:32.656] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T11:52:06.997] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/cElnFcmshz6
+[36m[2025-10-22T11:54:10.410] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T11:54:24.346] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T11:54:38.614] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T11:55:06.236] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/wMO2P229dP3
+[36m[2025-10-22T11:57:12.579] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T11:57:25.810] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T11:57:40.514] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T11:58:09.466] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/voIZd4Q09PO
+[36m[2025-10-22T12:00:08.781] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T12:00:17.093] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T12:00:28.280] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T12:00:42.225] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/b5bvOVw3fOY
+[36m[2025-10-22T12:03:10.461] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T12:03:21.682] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T12:03:35.805] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T12:04:27.378] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/tMcKYao720L
+[36m[2025-10-22T12:06:08.452] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T12:06:23.336] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T12:06:42.729] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T12:07:01.135] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/BGSLU6dBewd
+[32m[2025-10-22T12:21:30.435] [INFO] main - [39m----------------------------------------------------------------------------------
+[32m[2025-10-22T12:21:30.439] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user automated_supervisor
+[32m[2025-10-22T12:21:30.481] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-22T12:21:33.826] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-22T12:24:00.000+02:00
+[32m[2025-10-22T12:24:01.919] [INFO] main - [39m----------------------------------------------------------------------------------
+[32m[2025-10-22T12:24:01.919] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user automated_supervisor
+[32m[2025-10-22T12:24:01.933] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-22T12:24:05.530] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-22T12:27:00.000+02:00
+[36m[2025-10-22T12:27:07.920] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T12:27:16.478] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[32m[2025-10-22T12:27:42.371] [INFO] main - [39m----------------------------------------------------------------------------------
+[32m[2025-10-22T12:27:42.371] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user automated_supervisor
+[32m[2025-10-22T12:27:42.384] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-22T12:27:55.414] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-22T12:30:00.000+02:00
+[36m[2025-10-22T12:30:06.407] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T12:30:22.934] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T12:30:44.429] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T12:31:22.368] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/hj0ArUDhCvH
+[36m[2025-10-22T12:33:08.268] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T12:33:17.711] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T12:33:25.703] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T12:33:44.821] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/GLC6mPI1oB4
+[36m[2025-10-22T12:36:09.443] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T12:36:24.159] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T12:36:31.357] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T12:36:46.512] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/tzJEyTog1mr
+[36m[2025-10-22T12:39:09.407] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T12:39:16.421] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T12:39:24.041] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T12:39:45.798] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/h6tiMe2RJsM
+[36m[2025-10-22T12:42:10.037] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T12:42:21.299] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T12:42:37.961] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T12:43:00.759] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/pIhOQfJaTez
+[36m[2025-10-22T12:45:06.745] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T12:45:19.569] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T12:45:28.752] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T12:45:54.004] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/jAQ38LQn5U4
+[32m[2025-10-22T15:00:18.663] [INFO] main - [39m----------------------------------------------------------------------------------
+[32m[2025-10-22T15:00:18.667] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user automated_supervisor
+[32m[2025-10-22T15:00:18.716] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-22T15:00:24.168] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-22T15:03:00.000+02:00
+[32m[2025-10-22T15:01:19.453] [INFO] main - [39m----------------------------------------------------------------------------------
+[32m[2025-10-22T15:01:19.453] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user automated_supervisor
+[32m[2025-10-22T15:01:19.476] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-22T15:01:25.315] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-22T15:03:00.000+02:00
+[36m[2025-10-22T15:03:08.658] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:03:14.509] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:03:37.192] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:03:57.272] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/hrFRxMee0dU
+[32m[2025-10-22T15:04:31.826] [INFO] main - [39m----------------------------------------------------------------------------------
+[32m[2025-10-22T15:04:31.866] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user automated_supervisor
+[32m[2025-10-22T15:04:31.976] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-22T15:04:35.764] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-22T15:06:00.000+02:00
+[36m[2025-10-22T15:06:09.376] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:06:17.881] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:06:48.603] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:07:21.960] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/Jn3msfeqK3U
+[36m[2025-10-22T15:09:08.598] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:09:19.463] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:09:39.999] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:10:08.923] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/fwm2NHC0FEB
+[36m[2025-10-22T15:12:08.361] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:12:16.923] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:12:27.398] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:12:53.054] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/WwcFxQ4qgLl
+[36m[2025-10-22T15:15:08.289] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:15:19.403] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:15:27.936] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:15:45.706] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/ShBUX1L677d
+[36m[2025-10-22T15:18:08.429] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:18:26.194] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:18:40.195] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:19:03.518] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/oSYVhnUTEF4
+[36m[2025-10-22T15:21:06.316] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:21:16.725] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:21:29.792] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:21:55.628] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/Nc0NCd5j9Ep
+[32m[2025-10-22T15:41:35.577] [INFO] main - [39m----------------------------------------------------------------------------------
+[32m[2025-10-22T15:41:35.580] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user automated_supervisor
+[32m[2025-10-22T15:41:35.619] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-22T15:41:43.446] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-22T15:42:00.000+02:00
+[36m[2025-10-22T15:42:05.065] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:42:17.569] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:42:59.261] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:43:57.713] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/M0gsgMdxezV
+[36m[2025-10-22T15:45:05.396] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:45:15.574] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:45:25.847] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:45:50.071] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/WAWJyJE6n8h
+[36m[2025-10-22T15:48:08.458] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:48:15.206] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:48:31.770] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:49:04.557] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/vY4gLTrL0Wu
+[36m[2025-10-22T15:51:08.792] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:51:20.207] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:51:34.259] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:52:01.672] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/ifaJR1NFjnY
+[36m[2025-10-22T15:54:10.935] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:54:23.472] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:54:46.036] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:55:26.121] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/OkSN0M9DReb
+[36m[2025-10-22T15:57:08.998] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T15:57:25.513] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T15:57:42.140] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T15:58:20.695] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/y06icNyxXmE
+[36m[2025-10-22T16:00:11.999] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T16:00:24.960] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T16:00:33.475] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T16:00:59.577] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/MRTk8sJAkRF
+[36m[2025-10-22T16:03:08.747] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T16:03:15.466] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T16:03:27.663] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T16:04:03.356] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/ESCXogf2wFJ
+[36m[2025-10-22T16:06:08.914] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T16:06:29.610] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T16:06:48.026] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T16:07:25.758] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/OEpBfyaPnPk
+[36m[2025-10-22T16:09:07.909] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T16:09:17.003] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T16:09:27.782] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T16:09:58.515] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/QuJ2vrRqGmC
+[36m[2025-10-22T16:12:07.941] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-22T16:12:13.303] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-22T16:12:20.653] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-22T16:12:42.982] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/TYpT7Etp6Tb
+[32m[2025-10-23T10:24:03.400] [INFO] main - [39m----------------------------------------------------------------------------------
+[32m[2025-10-23T10:24:03.404] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user automated_supervisor
+[32m[2025-10-23T10:24:03.446] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-23T10:24:05.802] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-23T10:27:00.000+02:00
+[91m[2025-10-23T10:25:10.636] [ERROR] scheduler - [39m{
+  "request": {
+    "method": "get",
+    "url": "constants",
+    "params": {
+      "paging": false,
+      "fields": "code,created,description,externalAccess,id,lastUpdated,name,publicAccess,shortName,userAccesses[access,displayName,id,name],userGroupAccesses[access,displayName,id,name],user[id,name]",
+      "filter": [
+        "code:eq:MDSYNC_config"
+      ]
+    }
+  }
+}
+[91m[2025-10-23T10:26:10.340] [ERROR] scheduler - [39m{
+  "request": {
+    "method": "get",
+    "url": "constants",
+    "params": {
+      "paging": false,
+      "fields": "code,created,description,externalAccess,id,lastUpdated,name,publicAccess,shortName,userAccesses[access,displayName,id,name],userGroupAccesses[access,displayName,id,name],user[id,name]",
+      "filter": [
+        "code:eq:MDSYNC_config"
+      ]
+    }
+  }
+}
+[91m[2025-10-23T10:27:10.358] [ERROR] scheduler - [39m{
+  "request": {
+    "method": "get",
+    "url": "constants",
+    "params": {
+      "paging": false,
+      "fields": "code,created,description,externalAccess,id,lastUpdated,name,publicAccess,shortName,userAccesses[access,displayName,id,name],userGroupAccesses[access,displayName,id,name],user[id,name]",
+      "filter": [
+        "code:eq:MDSYNC_config"
+      ]
+    }
+  }
+}
+[35m[2025-10-23T10:27:22.723] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:27:44.432] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:27:54.772] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-23T10:28:17.075] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:28:27.636] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-23T10:28:48.294] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:28:58.768] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-23T10:29:10.692] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:29:22.746] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:29:34.763] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:29:46.811] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:30:03.591] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:30:18.575] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:30:30.570] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:30:47.352] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:31:04.772] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:31:16.049] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-23T10:31:29.690] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:31:40.065] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-23T10:31:53.298] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:32:05.963] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:32:21.074] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:32:31.798] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-23T10:32:54.854] [FATAL] main - [39mUnable to connect with remote instance
+[35m[2025-10-23T10:33:11.597] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[35m[2025-10-23T10:33:29.553] [FATAL] main - [39m{
+  "request": {
+    "method": "get",
+    "url": "/system/info"
+  }
+}
+[32m[2025-10-23T10:33:42.043] [INFO] main - [39m----------------------------------------------------------------------------------
+[32m[2025-10-23T10:33:42.044] [INFO] main - [39mScript initialized on https://dev.eidsr.znphi.co.zm with user automated_supervisor
+[32m[2025-10-23T10:33:42.063] [INFO] main - [39mLoading synchronization rules from remote server
+[32m[2025-10-23T10:33:51.826] [INFO] scheduler - [39mScheduling sync rule Copy to TEST Zebra training sync (O94d60taEHn) at 2025-10-23T10:36:00.000+02:00
+[36m[2025-10-23T10:36:14.483] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-23T10:37:20.768] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-23T10:39:15.915] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-23T10:39:45.153] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-23T10:39:50.052] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-23T10:41:32.061] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-23T10:42:09.730] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-23T10:42:32.969] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-23T10:42:32.971] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/gL4sFSOB0eJ
+[36m[2025-10-23T10:42:46.341] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/fBEaSN101sy
+[36m[2025-10-23T10:45:10.672] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-23T10:45:32.592] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-23T10:45:53.784] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-23T10:48:19.093] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-23T10:48:35.101] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-23T10:49:17.104] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-23T10:49:59.205] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/x1u9uy5ESfu
+[36m[2025-10-23T10:51:09.121] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-23T10:52:34.600] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-23T10:53:55.066] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-23T10:54:07.723] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-23T10:54:47.333] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-23T10:55:24.881] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/j7PXhAtshUu
+[36m[2025-10-23T10:55:33.687] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[36m[2025-10-23T10:56:28.750] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/gK3K6o2mFGG
+[36m[2025-10-23T10:57:22.439] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[36m[2025-10-23T10:57:48.583] [DEBUG] Copy to TEST Zebra training sync - [39mPreparing synchronization
+[36m[2025-10-23T10:58:43.426] [DEBUG] Copy to TEST Zebra training sync - [39mImporting in instance Zebra Training
+[91m[2025-10-23T10:59:12.893] [ERROR] Copy to TEST Zebra training sync - [39mFailed executing rule: {
+  "request": {
+    "method": "get",
+    "url": "/tracker/trackedEntities",
+    "params": {
+      "program": "xDsAFnQMmeU",
+      "orgUnit": "BxrIbNW7f3K;oEBf29y8JP8;HPGiE9Jjh2r;sNAdEeUXVUz;i28jnGjQN10;hPzLRPGQhyk;kbRJIC4LHCT;tbIRVsMQUdg;ELt9FU92XZD;n0CXsSP6Esm;jNFgOiE4moz;sLIHwiFp41i;y3gZjiNvEhh;d9vCXNPwvvL;b2Cgyi4BuiO;b5QDzyFeLWd;kscNOUDO0XN;A9wU7lhL721;SfFrfySzRgY;bhNMagz9WhD;G2nVDIpA0mE;Vra182PfVXT;ydyJb1RAy4U;UNR4TzatEyp;cButKSe15Zq;bPggpIUH2Bw;wXmqWz5yKbw;Y5Qs8ZnXPo7;Emc3MBqdet8;l7kwddqAUuV;AzWWgprM3XA;eL16jL32aft;f2v64XQg4O6;MHol2AAQxSL;Gk1xAY3wm9w;Pq4OSjJIF4z;ntoX1PkiWri;NLjvK1QsrN3;hywxVKv48Xp;MQrVneDhKKn;o8B4Up9xxJI;X8wgqN4p9l9;QTtxiWj8ONP;Oapn6R4rt3D;A84b9TjHfN4;jCJxK8sFH40;bjCC79pZC5f;oFvkx78MhC9;RXl1ctHnd1A;bW1rTUYvPMz;cLYG2oIinWU;na58mHU96zc;o0jgNBf8WkJ;ibwukc3IOtw;nO68NTtcdw2;FuvOOwvBw0p;DwYuydz94te;iw118CSx0OW;rsnNQkFGMcj;WUGwOojuXhn;VwikQC0hLMx;QZt3FzaOkx9;zVGDJflzhPb;dp5cPWW6xv8;P7NaqvIQyOs;PlQiD2woAPw;rPFvpPr79FT;TPkxPw2bhI8;EdEpJ41rhF6;rmtQCSpiaGq;e89vE6G7gSP;UE7BZCcd4ru;U0FqpXTYwNn;SJjjM0qNelL;BdX6cE5mRtc;qKkhij0V9Wb;Q2vsyZtjCKw;sYuch1KySuv;Y6VY97xzyvw;ezPzz97CaXr;svOkUE0zEKJ;w7Ef7JBBaPq;weCNzKLpK2o;OAqKXOIWje0;BF2UmDQqcjZ;grvG4PUGBwQ;SvFNQpplnch;XGrRE6z2k1p;TKOOF8cvLah;SQT8xjbvWwf;MwFm7Ir4vzI;hMOurLMZjoX;DM5Sjew7MCn;k3q47RyPfIf;NRs3xBI4qF6;Xuov31JWDss;mJa1jLXRrrK;Q9ewrtYhNOv;v5q6MnxfJHT;h1YXoH8lV3A;dPAa9yBDF5m;kMIsLurEHGC;oyW7RtZeyts;PN8pr9gsQ6d;yuZxGzmJmJx;HefsNe70KUl;xu3OhvvaqO2;N7Zb9bZIFfU;NBWNnxGW6MO;XAAy2m8nuK4;STo5teksHbj;H8e2u6ULtJn;vbwN4b2ls0C;aowwl8HXAPF;UdwuRGdGJVT;ezsliaw6gka",
+      "enrollmentEnrolledAfter": "2025-10-23",
+      "totalPages": true,
+      "page": 1,
+      "pageSize": 250,
+      "fields": "attributes,createdAt,createdAtClient,deleted,enrollments[createdAt,createdAtClient,deleted,enrolledAt,enrollment,followUp,notes,occurredAt,orgUnit,orgUnitName,program,status,storedBy,trackedEntity,updatedAt,updatedAtClient],inactive,orgUnit,programOwners,relationships,trackedEntity,trackedEntityType,updatedAt,updatedAtClient"
+    }
+  }
+}
+[36m[2025-10-23T11:00:04.231] [DEBUG] Copy to TEST Zebra training sync - [39mFinished. Report available at https://dev.eidsr.znphi.co.zm/api/apps/MetaData-Synchronization/index.html#/history/events/fSHj63N6tz5
+[36m[2025-10-23T11:03:28.276] [DEBUG] Copy to TEST Zebra training sync - [39mStart events rule with frequency: Every 3 minutes
+[91m[2025-10-23T11:04:27.166] [ERROR] Copy to TEST Zebra training sync - [39mFailed executing rule: {
+  "request": {
+    "method": "get",
+    "url": "/sharing",
+    "params": {
+      "type": "dataStore",
+      "id": "jN1V5ZO2Xg2"
+    }
+  }
+}
+[32m[2025-10-23T11:06:17.853] [INFO] scheduler - [39mCancelling rule with id O94d60taEHn
